@@ -1,106 +1,98 @@
-# Hey there, I'm Karol 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Karol Leszczyński — buduję i prowadzę projekty cyfrowe, aż zaczną pracować" src="assets/header-light.svg">
+</picture>
 
-<div align="center">
-  
-  [![Portfolio](https://img.shields.io/badge/Portfolio-karol--leszczynski.pl-0891b2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://karol-leszczynski.pl)
-  [![Email](https://img.shields.io/badge/Email-kontakt@karol--leszczynski.pl-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kontakt@karol-leszczynski.pl)
-  
-</div>
+Jestem programistą z Torunia. Buduję aplikacje webowe i mobilne, sklepy internetowe,
+dodatki do przeglądarki, Worda i WordPressa oraz integracje no-code — własne produkty
+i projekty klientów.
 
-## 🚀 About Me
+---
 
-Full-stack dev from Poland. I ship SaaS products, Astro sites, and LaTeX textbooks.
+## Produkty
+
+Każdy ma prawdziwych użytkowników, własną infrastrukturę i historię wdrożeń w sklepach.
+
+| Produkt | Rok | Co to jest | Kanały wydania |
+| --- | --- | --- | --- |
+| **[Matury Online](https://matury-online.pl)** | 2025 | Przygotowanie do matury z 11 przedmiotów. Wypracowania ocenia model według kryteriów CKE, nagrania do angielskiego i niemieckiego powstają na żywo. | Web · Google Play |
+| **[Sitario](https://sitario.com)** | 2025 | Strona firmowa w abonamencie: system pisze treści, publikuje ją na domenie klienta w godzinę i prowadzi dalej. Osobny moduł uruchamia kampanię Google Ads. | Web · Google Play (PWA) |
+| **[Cytado](https://cytado.com)** | 2026 | Przypisy z numerem strony z druku i linkiem do źródła. Kiedy źródła nie ma, mówi to wprost, zamiast je wymyślić. | Web · Chrome Web Store · Word/Docs i WordPress *(w weryfikacji)* |
+| **[Smart-Copy](https://www.smart-copy.ai)** | 2024 | Teksty pisane na źródłach: research, konspekt do akceptacji, pisanie sekcjami, grafika. Publiczne API i webhooki. | Web · Zapier · n8n · WordPress · Google Play i Make *(w weryfikacji)* |
+| **[InkMagnet](https://inkmagnet.com)** | 2026 | Generator ebooków: research, rozdziały ze źródłami, okładka, PDF w jakości drukarskiej i EPUB. | Web · Google Play *(w przygotowaniu)* |
+| **[Silniki Elektryczne](https://silniki-elektryczne.com.pl)** | 2021 | Sklep i hurtownia silników od 0,09 do 285 kW. Wyszukiwarka rozumie zapytania w rodzaju „4kW 1400obr SEW”. | Sklep |
+| **[Mekra](https://www.mekra.pl)** | 2025 | Fronty meblowe na wymiar. Konfigurator liczy cenę na bieżąco: dekor, wymiary każdego frontu, ramiak 7/18/36/60 mm, szkło i lustro. | Sklep |
+
+---
+
+## Jak to robię
+
+**Cały stos, jedna głowa.** Backend, frontend, baza, kolejki, płatności, poczta, DNS, serwery.
+Nie ma etapu, w którym trzeba czekać na kogoś innego albo tłumaczyć kontekst od nowa.
+
+**Do klientów, nie do prezentacji.** Projekt kończy się pozyskanymi klientami i rosnącym
+ruchem — a po drodze wpisem w Google Play, Chrome Web Store czy katalogu Zapiera, razem
+z weryfikacjami, regulaminem i polityką prywatności, które te sklepy sprawdzają.
+
+**Prowadzenie po starcie.** Kilka z tych produktów działa od lat i wciąż dostaje nowe
+funkcje. Utrzymanie to monitoring, backupy, migracje i odbieranie telefonu, gdy coś
+padnie w niedzielę.
+
+**Rachunek się musi zgadzać.** Infrastruktura dobierana pod realny ruch, a nie pod slajd.
+Wspólne serwery dla kilku projektów, koszty modeli AI liczone per wywołanie.
+
+**Skalowanie, gdy jest po co.** Kolejki zamiast długich żądań, cache tam gdzie boli,
+migracje bez przestoju.
+
+**Decyzje na danych.** GA4, Search Console, logi i własne panele — sprawdzam, co
+faktycznie się klika i ile kosztuje, zanim zaproponuję kolejny krok.
+
+---
+
+## Warsztat
+
+Ten sam schemat obsługuje platformę edukacyjną, generator tekstów i sklep — zmienia się
+logika, nie fundament.
+
 ```
-// 15 lat temu pisałem teksty SEO za 5 zł/1000 znaków.
-// Teraz stawiam SaaS-y na AWS i kompiluję podręczniki w LaTeX-u.
-// Po drodze: WordPress → Node.js → React → Astro → "czemu to nie działa na produkcji?"
-// Baza: Toruń. Stack: whatever ships.
+Klienci      Astro + React · Expo / React Native · Chrome MV3 · Word i Google Docs · Zapier / n8n / Make
+Krawędź      CloudFront + S3 · nginx i certyfikaty · Route 53
+Aplikacja    Fastify 5 · Next.js (App Router) · PM2 na EC2
+Praca w tle  kolejki zadań · cron i watchdogi · worker w Pythonie
+Dane         PostgreSQL · Prisma albo czyste SQL · S3 na pliki
+Usługi       Claude API · Replicate (FLUX) · Stripe · SES · Google TTS
 ```
 
-## 💼 Featured Projects
+Poza tym: LaTeX i Quarto do podręczników przygotowywanych do druku.
 
-### 🎓 **MaturaPolski.pl** 
-AI platform for Polish language exam preparation – essays, analysis, personalized feedback
-`React` `TypeScript` `Node.js` `Claude AI` `AWS`
+---
 
-### ✍️ **Smart-Copy.ai**
-Advanced AI content generation platform with multi-agent architecture
-`React 18` `TypeScript` `Vite` `Claude AI` `PostgreSQL`
+## Liczby
 
-### ⚡ **Silniki-Elektryczne.com.pl**
-E-commerce platform with Allegro integration – **+40% sales increase** after migration from WooCommerce
-`Next.js` `Node.js` `PostgreSQL` `Allegro API`
+Ostatnie 90 dni na 48 prowadzonych domenach — własne produkty i serwisy klientów razem
+(dane klientów wyłącznie w sumach zbiorczych):
 
-### ✏️ **Interpunkcja.com.pl**
-AI punctuation checker with grammar explanations and rule learning
-`React 18` `TypeScript` `Vite` `Claude AI`
+```
+21 442   użytkowników
+32 416   sesji
+21 963   wejść z wyszukiwarki
+1,08 mln wyświetleń w Google
+```
 
-### 🏠 **GrandKuchnie.pl**
-Professional website for custom kitchen manufacturer with portfolio system
-`Next.js` `Prisma` `TypeScript` `Tailwind CSS`
+Odczyt z 13.08.2026, okres 14.05–12.08.2026. Część wzrostu to serwisy, które doszły
+w tym czasie — na [karol-leszczynski.pl](https://karol-leszczynski.pl) jest ten sam
+wykres miesiąc po miesiącu.
 
-### 🌐 **TorWeb.pl**
-Web agency site with full GDPR cookies system & Google Consent Mode v2
-`Astro 5` `TypeScript` `Tailwind CSS`
+---
 
-### 📚 **Educational Publications**
-11 professional workbooks in LaTeX/Quarto for vocational schools – ready for print
-`LaTeX` `Quarto` `Python` `R Markdown`
+## Kontakt
 
-## 🛠️ Tech Stack
+Masz produkt, który powinien trafić dalej niż tylko na własną stronę? Odpisuję zwykle
+tego samego dnia — najchętniej na konkret.
 
-### Frontend
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Astro](https://img.shields.io/badge/-Astro-FF5D01?style=flat-square&logo=astro&logoColor=white)
+- **[kontakt@karol-leszczynski.pl](mailto:kontakt@karol-leszczynski.pl)**
+- **[+48 509 370 772](tel:+48509370772)**
+- [karol-leszczynski.pl](https://karol-leszczynski.pl)
+- [Profil w Google Play](https://play.google.com/store/apps/dev?id=4718775522077562092&hl=pl)
 
-### Backend
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-
-### Database & Cloud
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-### AI & Automation
-![Claude](https://img.shields.io/badge/-Claude_AI-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![OpenAI](https://img.shields.io/badge/-OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Make](https://img.shields.io/badge/-Make.com-6D3EE6?style=flat-square&logo=make&logoColor=white)
-![Airtable](https://img.shields.io/badge/-Airtable-18BFFF?style=flat-square&logo=airtable&logoColor=white)
-
-### Publishing & Documentation
-![LaTeX](https://img.shields.io/badge/-LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
-![Quarto](https://img.shields.io/badge/-Quarto-75AADB?style=flat-square&logo=quarto&logoColor=white)
-
-## 🎯 What I'm Up To
-
-- 🎓 Scaling **MaturaPolski.pl** for 2025 exam season
-- 🤖 Building AI agents for content automation
-- 📚 Publishing educational workbooks (11 ready for print)
-- 🛒 Migrating e-commerce from WooCommerce to custom Next.js solutions
-- ⚡ Integrating Claude AI & OpenAI into business workflows
-
-## 📫 Let's Connect
-
-Got an interesting project? Let's talk about:
-- **🌐 Modern web applications** with Next.js, Astro & TypeScript
-- **🤖 AI integrations** for your business
-- **⚡ Process automation** to save time and money
-- **📚 Professional publishing** with LaTeX/Quarto
-- **🛒 E-commerce solutions** and WooCommerce migrations
-
-<div align="center">
-  
-  **[📧 kontakt@karol-leszczynski.pl](mailto:kontakt@karol-leszczynski.pl)** | **[📱 +48 509 370 772](tel:+48509370772)**
-  
-  ---
-  
-  <sub>From copywriting to code – crafting digital solutions since 2009</sub>
-  
-</div>
+<sub>Piszę od 2009 roku, koduję od kilkunastu. Jedno wynikło z drugiego.</sub>

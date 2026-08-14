@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Karol Leszczyński — buduję i prowadzę projekty cyfrowe, aż zaczną pracować">
+  <rect width="1200" height="280" fill="#0a0b0d"/>
+  <rect x="0.5" y="0.5" width="1199" height="279" fill="none" stroke="#23262d"/>
+
+  <g font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="14" letter-spacing="3">
+    <text x="64" y="72" fill="#d8863b">TORUŃ</text>
+    <text x="150" y="72" fill="#74736d">· SOLO · OD 2009</text>
+    <text x="1136" y="246" fill="#74736d" font-size="13" letter-spacing="2" text-anchor="end">karol-leszczynski.pl</text>
+  </g>
+
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="52">
+    <text x="64" y="158" fill="#f2efe9">Buduję i prowadzę projekty cyfrowe,</text>
+    <text x="64" y="220" fill="#d8863b" font-style="italic">aż zaczną pracować.</text>
+  </g>
+</svg>
