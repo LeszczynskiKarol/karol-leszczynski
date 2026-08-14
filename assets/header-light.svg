@@ -1,15 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Karol Leszczyński — buduję i prowadzę projekty cyfrowe, aż zaczną pracować">
-  <rect width="1200" height="280" fill="#f4f1e8"/>
-  <rect x="0.5" y="0.5" width="1199" height="279" fill="none" stroke="#d3ccbb"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Karol Leszczyński — buduję i prowadzę projekty cyfrowe, aż zaczną pracować">
+  <rect width="1200" height="320" fill="#f4f1e8"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" fill="none" stroke="#d3ccbb"/>
+
+  <defs><clipPath id="k"><rect x="0" y="10" width="48" height="26"/></clipPath></defs>
+  <g transform="translate(64 40) scale(1.25)">
+    <g clip-path="url(#k)" stroke="#16181c" stroke-width="4.4" fill="none">
+      <path d="M15 4V42"/>
+      <path d="M15 21.8 36 0.8"/>
+      <path d="M15 21.8 36 42.8"/>
+    </g>
+    <rect x="8.5" y="36" width="30" height="3.2" fill="#a3521a"/>
+  </g>
 
   <g font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="14" letter-spacing="3">
-    <text x="64" y="72" fill="#a3521a">TORUŃ</text>
-    <text x="150" y="72" fill="#6a6d74">· SOLO · OD 2009</text>
-    <text x="1136" y="246" fill="#6a6d74" font-size="13" letter-spacing="2" text-anchor="end">karol-leszczynski.pl</text>
+    <text x="64" y="132" fill="#a3521a">TORUŃ</text>
+    <text x="150" y="132" fill="#6a6d74">· SOLO · OD 2009</text>
+    <text x="1136" y="290" fill="#6a6d74" font-size="13" letter-spacing="2" text-anchor="end">karol-leszczynski.pl</text>
   </g>
 
   <g font-family="Georgia, 'Times New Roman', serif" font-size="52">
-    <text x="64" y="158" fill="#16181c">Buduję i prowadzę projekty cyfrowe,</text>
-    <text x="64" y="220" fill="#a3521a" font-style="italic">aż zaczną pracować.</text>
+    <text x="64" y="202" fill="#16181c">Buduję i prowadzę projekty cyfrowe,</text>
+    <text x="64" y="264" fill="#a3521a" font-style="italic">aż zaczną pracować.</text>
   </g>
 </svg>
